@@ -1,0 +1,7 @@
+timestamp,target_name,host,ping_status,port,port_status,port_latency_ms
+2026-01-08T13:13:24,Google DNS,8.8.8.8,UP,53,OPEN,39.2
+2026-01-08T13:13:24,Google DNS,8.8.8.8,UP,443,OPEN,44.8
+2026-01-08T13:13:24,Cloudflare DNS,1.1.1.1,UP,53,OPEN,38.2
+2026-01-08T13:13:24,Cloudflare DNS,1.1.1.1,UP,443,OPEN,73.6
+2026-01-08T13:13:24,GitHub,github.com,UP,80,OPEN,95.4
+2026-01-08T13:13:24,GitHub,github.com,UP,443,OPEN,64.0

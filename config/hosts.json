@@ -1,0 +1,8 @@
+{
+  "targets": [
+    { "name": "Google DNS", "host": "8.8.8.8", "ports": [53, 443] },
+    { "name": "Cloudflare DNS", "host": "1.1.1.1", "ports": [53, 443] },
+    { "name": "GitHub", "host": "github.com", "ports": [80, 443] }
+  ],
+  "timeout_seconds": 2
+}
